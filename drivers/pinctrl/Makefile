@@ -4,6 +4,7 @@ obj-y					+= pinctrl-uclass.o
 obj-$(CONFIG_$(PHASE_)PINCTRL_GENERIC)	+= pinctrl-generic.o
 
 obj-y					+= broadcom/
+obj-y					+= eswin/
 obj-y					+= nxp/
 
 obj-$(CONFIG_ARCH_ASPEED)		+= aspeed/
