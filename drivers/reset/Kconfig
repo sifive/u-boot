@@ -80,6 +80,12 @@ config RESET_BRCMSTB_RESCAL
 	  If you wish to use reset resources managed by the Broadcom
 	  Reset Controller, say Y here. Otherwise, say N.
 
+config RESET_ESWIN
+	bool "Reset controller driver for ESWIN SoCs"
+	depends on DM_RESET
+	help
+	  This enables reset controller support for ESWIN SoCs.
+
 config RESET_UNIPHIER
 	bool "Reset controller driver for UniPhier SoCs"
 	depends on ARCH_UNIPHIER
