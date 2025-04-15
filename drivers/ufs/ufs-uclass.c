@@ -23,7 +23,6 @@
 #include <scsi.h>
 #include <ufs.h>
 #include <asm/io.h>
-#include <asm/dma-mapping.h>
 #include <linux/bitops.h>
 #include <linux/delay.h>
 #include <linux/dma-mapping.h>
